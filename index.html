@@ -233,8 +233,8 @@ Barcelona’s Superblocks: Putting People at the Centre – Literally   By Miche
       count += paragraph.textContent.trim().split(/\s+/).filter(Boolean).length;
     });
 
-    document.getElementById('totalWordCount').text =
-      `Total word count: ${count}`;
+   document.getElementById('totalWordCount').textContent =
+  `Total word count: ${count}`;
   }
 
   document.addEventListener('DOMContentLoaded', displayTotalWordCount);
