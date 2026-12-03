@@ -222,19 +222,22 @@ Barcelona’s Superblocks: Putting People at the Centre – Literally   By Miche
   <!-- ////////////////////////////// Word count function ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- Placeholder for total word count -->
-<p id="totalWordCount"></p>
-        <script>
-  function displayTotalWordCount() {
-    const text = [...document.querySelectorAll('.word-count-text')]
-      .map(paragraph => paragraph.textContent)
-      .join(' ');
+<p id="totalWordCount">Testing: count should appear here</p>
 
-    const words = text.trim().split(/\s+/).filter(Boolean);
-    document.getElementById('totalWordCount').textContent =
-      `Total word count: ${words.length}`;
+<script>
+  function displayTotalWordCount() {
+    const paragraphs = document.querySelectorAll('.word-count-text');
+    let count = 0;
+
+    paragraphs.forEach(paragraph => {
+      count += paragraph.textContent.trim().split(/\s+/).filter(Boolean).length;
+    });
+
+    document.getElementById('totalWordCount').text =
+      `Total word count: ${count}`;
   }
 
-  window.addEventListener('DOMContentLoaded', displayTotalWordCount);
+  document.addEventListener('DOMContentLoaded', displayTotalWordCount);
 </script>
 </body>
     </html>
