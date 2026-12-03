@@ -1,157 +1,243 @@
 <!DOCTYPE html>
 <html lang="en" class="scrollsmooth">
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Barcelona Superblocks</title>
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script>
-            tailwind.config = { darkMode: 'class' };
-        </script>
-    </head>
-
-    <body class="bg-[url('ebrdgreencities.jpg')] bg-cover bg-center bg-no-repeat text-black dark:text-slate-100 min-h-screen">
-        <div class="min-h-screen bg-white/75 dark:bg-black/65 text-black dark:text-white p-6 transition-colors duration-200">
-            <div class="max-w-5xl mx-auto space-y-12 flex justify-center">
-                <img src="download.png" alt="Project Banner" class="h-20 w-auto object-contain rounded-md">
-            </div>
-
-            <div class="fixed top-6 left-6 z-50 flex justify-start items-center mb-6">
-                <button id="theme-toggle" class="p-3.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-black dark:bg-white text-black dark:text-white shadow-sm hover:bg-black dark:hover:bg-white transition-colors duration-200">
-                    🌙
-                </button>
-            </div>
-
-            <h1 class="text-center"><b>ENG0018 COMPUTER LABORATORY 2026/27</b></h1>
-            <h2 class="text-center">STUDENT URN: 6986502</h2>
-            <h2 class="text-center"><b>The New Urban Planning Standard or Eco-Gentrification? A Report on Land Use, Livability and Equity in Barcelona's Superblocks</b></h2>
-
-            <style>
-                table {
-                    font-family: arial, sans-serif;
-                    border-collapse: collapse;
-                    width: 30%;
-                }
-                td, th {
-                    border: 3px solid;
-                    text-align: left;
-                }
-            </style>
-
-            <div class="max-w-5xl mx-auto space-y-10">
-                <div class="w-fit bg-white/70 dark:bg-black/70 p-5 rounded-xl shadow-sm">
-                    <table>
-                        <tr><th><h3>Table of contents</h3></th></tr>
-                        <tr><td><a href="#Abstract" class="hover:underline text-black dark:text-white font-medium">Abstract</a></td></tr>
-                        <tr><td><a href="#Introduction" class="hover:underline text-black dark:text-white font-medium">Introduction</a></td></tr>
-                        <tr><td><a href="#Analysis and discussion" class="hover:underline text-black dark:text-white font-medium">Analysis and discussion</a></td></tr>
-                        <tr><td><a href="#References" class="hover:underline text-black dark:text-white font-medium">References</a></td></tr>
-                    </table>
-                </div>
-
-                <div class="w-full bg-white/70 dark:bg-black/70 p-5 rounded-xl shadow-sm space-y-10">
-                    <h3 id="Abstract"><b>Abstract</b></h3>
-
-                    <h3 id="Introduction"><b>Introduction</b></h3>
-                    <p class="word-count-text">The Barcelona grid network was designed in 1855 by urban planner Ildefons Cerdà to combat issues such as overcrowding, poor ventilation, and disease outbreaks, all of which were plaguing the city (<a href="#ref-amati">Amati, Stevens and Rueda 2024</a>). The grid network is a 3:1 ratio of structures to streets, with streets in Barcelona being separated into streets and local streets based on size and expected usage, with the building blocks in the grid network known as cantons. The Superblocks model transforms this traditional grid by redefining how streets are organised and how public space is used.</p>
-
-                    <hr>
-
-                    <h3 id="Analysis and discussion"><b>Analysis and Discussion</b></h3>
-                    <p class="word-count-text">Reallocating street space from motor vehicles to pedestrians is a primary success of the Barcelona Superblocks model, aligning directly with urban design principles that prioritise accessibility, walkability and public life (<a href="#ref-castrezzati">Castrezzati 2023</a>). This model has been able to make Barcelona safer and healthier by reducing vehicle traffic and noise while allowing more space for community activities and green infrastructure (<a href="#ref-perez">Pérez et al. 2025</a>).</p>
-
-                    <img src="(Image by Ajuntament de Barcelona).jpg" alt="Figure 1" class="h-auto w-auto object-contain rounded-md">
-                    <p>Figure 1: Image illustrating the old model of the city compared to the new model. Source: Ajuntament de Barcelona</p>
-
-                    <p class="word-count-text">When redesigning a city, urban planners must consider the locals and how changes affect their daily lives, and the superblocks model is no exception. While the model succeeds in meeting its promises of creating liveable and pedestrian-oriented streets, the benefits are not distributed equally. Higher demand and rising property values can displace lower-income residents, limiting their ability to remain in transformed neighbourhoods.</p>
-                    <p class="word-count-text">The environmental street calming interventions and the addition of green areas transform superblocks into desirable urban areas; however, this desirability is the reason for property speculation due to the increase in housing demand. As a result, the economic benefits may increasingly accrue to developers and higher-income households rather than existing residents.</p>
-                    <p class="word-count-text">Barcelona’s Superblocks show that reclaiming street space enhances urban liveability, but achieving true socio-spatial equity requires pairing environmental transformations with aggressive housing policies that protect affordable homes and vulnerable communities.</p>
-
-                    <h3 id="References"><b>References</b></h3>
-                    <hr>
-                    <p class="ex1">
-                        <a id="ref-amati" href="https://journals.sagepub.com/doi/10.1177/12063312231159229" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
-                            Taking Play Seriously in Urban Design: The Evolution of Barcelona’s Superblocks
-                            Amati, M., Stevens, Q., &amp; Rueda, S. (2024). Taking Play Seriously in Urban Design: The Evolution of Barcelona’s Superblocks. Space and Culture, 27(2), 156-171.
-                        </a>
-                    </p>
-                    <p><a id="ref-perez" href="https://link.springer.com/article/10.1186/s12889-025-21835-z" target="_blank" rel="noreferrer" class="underline hover:opacity-70">Environmental and health effects of the Barcelona superblocks</a></p>
-                    <p><a id="ref-tuneourblock" href="https://www.tuneourblock.eu/wp-content/uploads/2024/09/TuneOurBlock_WP02_case-study_Superblocks-in-Barcelona.pdf" target="_blank" rel="noreferrer" class="underline hover:opacity-70">Superblocks in Barcelona</a></p>
-                    <p><a id="ref-nycdcp" href="https://www.nyc.gov/assets/planning/download/pdf/planning-level/urban-design/principles-of-good-urban-design-nyc-022024.pdf" target="_blank" rel="noreferrer" class="underline hover:opacity-70">Principles of Good Urban Design NYC</a></p>
-                    <p><a id="ref-castrezzati" href="https://citychangers.org/barcelona-superblocks/" target="_blank" rel="noreferrer" class="underline hover:opacity-70">Barcelona’s Superblocks: Putting People at the Centre – Literally. By Michele Castrezzati, March 28, 2023</a></p>
-
-                    <div id="last-updated">Loading last update time...</div>
-                    <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
-                        Verify Last Modified Time
-                    </button>
-
-                    <p id="totalWordCount">Calculating word count...</p>
-                    <hr>
-                </div>
-            </div>
+        <meta chartset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, inttial-scale=1.0">
+<body>        
+<body class="bg-[url('ebrdgreencities.jpg')] bg-cover bg-center bg-no-repeat text-black dark:text-slate-100 min-h-screen"></body>
+    <div class="min-h-screen bg-white/75 dark:bg-black/65 text-black dark:text-white p-6 transition-colors duration-200">
+        
+    <div class="max-w-5xl mx-auto space-y-12 flex justify-center">
+    <img src="download.png" alt="Project Banner" class="h-20 w-auto object-contain rounded-md">
         </div>
+    
+    <body class="bg-black dark:bg-white text-white dark:text-black min-h-screen transition colors duration-200 p-6">
+<div class="fixed top-6 left-6 z-50 flex justify-start items-center mb-6">
+    <button id="theme-toggle" class="p-3.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-black dark:bg-white text-black dark:text-white shadow-sm hover:bg-black dark:hover:bg-white transition-colors">
+            🌙
+        <h2 style="font-family:calibri;" class="text-xl font-bold"></h2>
+        </button>
+    </div>
+        
 
-        <script>
-            const toggleBtn = document.getElementById('theme-toggle');
 
-            if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-                document.documentElement.classList.add('dark');
-                toggleBtn.innerHTML = '☀️';
-            }
 
-            toggleBtn.addEventListener('click', () => {
-                document.documentElement.classList.toggle('dark');
-                const isDark = document.documentElement.classList.contains('dark');
-                localStorage.setItem('theme', isDark ? 'dark' : 'light');
-                toggleBtn.innerHTML = isDark ? '☀️' : '🌙';
-            });
+ <head>   
+<h1 class="text-center"><b>ENG0018 COMPUTER LABORATORY 2026/27</b></h1>
+     <h2 class="text-center">STUDENT URN: 6986502</h2>
 
-            async function getLastUpdatedTime() {
-                const url = 'https://api.github.com/repos/FEPSFY6986502/FY6986502/commits';
-                try {
-                    const response = await fetch(url, {
-                        headers: { 'Accept': 'application/vnd.github.v3+json' }
-                    });
-                    if (!response.ok) throw new Error(`Error fetching data: ${response.status}`);
+   <h2 class="text-center"><b>The New Urban Planning Standard or Eco-Gentrification? A Report on Land Use, Livability and Equity in Barcelona's Superblocks</b></h2>
 
-                    const commits = await response.json();
-                    if (commits.length > 0) {
-                        const lastCommitDate = new Date(commits[0].commit.committer.date);
-                        document.getElementById('last-updated').textContent = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
-                    } else {
-                        document.getElementById('last-updated').textContent = 'No commits found in the repository.';
-                    }
-                } catch (error) {
-                    document.getElementById('last-updated').textContent = 'Error fetching update time. Please check the repository details.';
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class', 
+        }
+            </script>
+
+<style>
+    table{
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+        width 30%;
+    }
+    td, th {
+        border: 3px
+        text-align: left;
+
+    }
+    tr:nth-child(even){
+
+    }
+</style>
+        <style>
+    table{
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+        width 30%;
+    }
+    td, th {
+        border: 3px
+        text-align: left;
+
+    }
+    tr:nth-child(even){
+
+    }
+</style>
+
+<div class="max-w-5xl mx-auto space-y-10">
+        <p class="ex1">
+<div class="w-fit bg-white/70 dark:bg-black/70 p-5 rounded-xl shadow-sm">    
+    <table>
+        <tr>
+            <th><h3>Table of contents</h3></th>
+        </tr>
+        <tr>
+            <td><a href="#Abstract" class="hover:underline text-black dark:text-white font-medium">Abstract</a></td>
+        </tr>
+        <tr>
+            <td><a href="#Introduction" class="hover:underline text-black dark:text-white font-medium">Introduction</a></td>
+        </tr>
+        <tr>
+            <td><a href="#Analysis and discussion" class="hover:underline text-black dark:text-white font-medium">Analysis and discussion</a></td>
+        </tr>
+        <tr>
+            <td><a href="#References" class="hover:underline text-black dark:text-white font-medium">References</a></td>
+        </tr>
+    </table>
+    </p>
+</div>
+            
+<div class="w-full bg-white/70 dark:bg-black/70 p-5 rounded-xl shadow-sm space-y-10">    
+    <h3 id="Abstract"><b>Abstract</b></h3>
+    <p class="ex1">
+        <p>
+            
+        </p>
+
+<h3 id="Introduction"><b>Introduction</b></h3>
+    <p class="ex1">
+<p class="word-count-text">
+The Barcelona grid network was designed in 1855 by urban planner Ildefons Cerdà to combat issues such as overcrowding, poor ventilation, and disease outbreaks, all of which were plaguing the city (<a href="#ref-amati" class="underline hover:opacity-70">Amati et al., 2023</a>; <a href="#ref-castrezzati" class="underline hover:opacity-70">Castrezzati, 2023</a>). In the 21st century, the new plague has become motorized traffic, with 85% of the roads being dedicated to vehicles (<a href="#ref-amati" class="underline hover:opacity-70">Amati et al., 2023</a>). As highlighted by the New York City Department of City Planning [NYC DCP] (2024), urban design needs to go beyond aesthetics and "enhance people's daily lives" by allowing people to walk comfortably whilst "confronting society's greatest challenges", which in Barcelona’s case entails improving traffic, air quality, and walkability. Barcelona’s Superblocks (Superilles) model does this by restructuring 3x3 grid cells into 10 km/h loops, reallocating over 70% of space to pedestrians (<a href="#ref-amati" class="underline hover:opacity-70">Amati et al., 2023</a>; Anguelovski et al., 2023; Iturralde, 2021). This report evaluates the Superblocks initiative by analysing its land-use and spatial efficiency, analysing the quality-of-life (QoL) split between the internal streets and the perimeter corridors, as well as assessing how environmental progress leads to property speculation and green gentrification (Anguelovski et al., 2023).        </p>
+
+    <hr>
+    
+   <h3 id="Analysis and discussion"><b>Analysis and Discussion</b></h3>
+<p class="word-count-text">
+            Reallocating street space from motor vehicles to pedestrians is a primary success of the Barcelona Superblocks model, aligning directly with urban design principles that prioritise accessibility, safety, mobility, and connectivity (<a href="#ref-nycdcp" class="underline hover:opacity-70">New York City Department of City Planning [NYC DCP] (2024)</a>; Rueda, 2019). Historically, Barcelona’s roads and public spaces were dedicated to motorized vehicles, at 85% and 60% respectively (Amati et al., 2024). This imbalance restricted street walkability and open space across the city (Amati et al., 2024; <a href="#ref-castrezzati" class="underline hover:opacity-70">Castrezzati, 2023</a>). The Superblock design model targets giving no less than 70% of public space to pedestrians, framing streetscapes as primary, multi-use public realms in contrast to relying on isolated Modernist parklands (Amati et al., 2024; Rueda, 2018). The restructuring of 3x3 grid cells into internal 10 km/h circulation loops forces vehicles to exit back to the perimeter roads (Amati et al., 2024; Iturralde, 2021). This design cuts through-traffic while preserving essential access for residential, delivery, and emergency services (Amati et al., 2024; Anguelovski et al., 2023; Iturralde, 2021). By pushing non-local vehicles onto surrounding perimeter corridors, former car-dominated roads are transformed into green, walkable public spaces that foster human connection, active transit, and public health (Amati et al., 2024; Anguelovski et al., 2023; <a href="#ref-perez" class="underline hover:opacity-70"><a href="#ref-perez" class="underline hover:opacity-70"><a href="#ref-perez" class="underline hover:opacity-70">Pérez et al., 2025</a></a></a>. However, redirecting traffic into perimeter corridors calls into question the socioeconomic and quality-of-life impacts on residents living along exterior streets (Anguelovski et al., 2023).
+</p>
+        <p>
+     <img src="(Image by Ajuntament de Barcelona).jpg" alt="Figure 1" class="h-auto w-auto object-contain rounded-md">
+   <p>
+       Figure 1: Image illustrating the old model of the city compared to the new model. Source: Ajuntament de Barcelona
+   </p> 
+</p>
+    <p class="word-count-text">
+When redesigning a city, urban planners must consider the locals and how changes affect their daily lives, and the superblocks model is no exception. While the model succeeds in meeting its promises of lower emissions and noise pollution, this comes at the expense of a disparity in the QoL of the residents. While people in the “winner” districts (inside superblocks) can enjoy the improvements listed above, this is not the norm for residents living closer to outside streets (“loser districts”), who still experience the noise and air pollution of the old city model. For example, after traffic calming in 2017, Viladomat Street (an arterial corridor in the exterior of the San Antoni Superblock) saw a 20% increase in traffic volume (~10,300 vehicles) by 2019 (Anguelovski et al., 2023). Residents living in these arteries reported a heightened feeling of traffic accident risks and noise exposure. Pressing upon this further, focus groups and qualitative research in neighborhoods such as Poblenou and Horta revealed that residents felt that traffic, air pollution, and noise had simply shifted into surrounding areas and not fully disappeared. We can confirm this from the 15% decrease in traffic in the internal streets, in contrast to the minimal 0.9% decrease in traffic in the streets in the wider vicinity, highlighting the lack of meaningful change in certain areas (Anguelovski et al.,2023). In terms of air quality, while the residents living in the “winner” districts enjoyed the 25% reduction in NO2 and 17% drop in PM10, (data from Sant Antoni’s central square), “loser” corridors still experienced conditions close to the original baseline, with only 10% of the residents feeling a noticeable decrease in air pollution, underscoring the disparity between the two areas of the superblock (Pérez et al.,2025). The disparities between the two districts highlight inner districts as “secluded islands of environmental privilege” (Anguelovski et al.,2023), which leads to green gentrification and the displacement of local people from their homes due to property speculation.
+</p>
+   <p class="word-count-text">
+The environmental street calming interventions and the addition of green areas transform superblocks into desirable urban areas; however, this desirability is the reason for property speculation due to green gentrification (Anguelovski et al., 2023) (Curran and Hamilton 2017, Gould, and Lewis 2017). Green gentrification is the idea that urban greening agendas shift the demographic of the area, leading to increased house prices and the displacement of working-class people from these areas (Anguelovski et al.,2023). This agenda centers Barcelona as a climate leader, making it an attractive city for international firms, international real estate investment, and expat workers, accelerating the green gentrification (Cocola-Gant and Lopez-Gay 2020). Residents that were surveyed in the Superblocks, especially the ones with school-aged families and housing-rights civic groups (i.e. Observatori dels Barris de Poblenou; La Flor de Maig), fear displacement due to the increase in urban greening, making a link between displacement and the attractiveness of the Superblock model. Although local citizens welcome the improved environmental changes, there is a looming fear that they could be displaced. To combat the eco-gentrification, the municipality of Barcelona has put in place anti-displacement measures, such as enforcing a 30% social housing quota for new residential builds, with Poblenou benefitting from 18 protected housing units within the superblock and 2,300 units across the broader Sant Marti district. This shows that physical street conversions and aggressive housing protections need to go hand in hand for green urban transformations to help civilians.
+</p>
+   <p class="word-count-text">
+Barcelona’s Superblocks show that reclaiming street space enhances urban liveability, but achieving true socio-spatial equity requires pairing environmental transformations with aggressive housing protections as well as network-wide traffic management.
+</p>
+        </p>
+    <p class="ex1">
+        <p>    <h3 id="References"><b>References</b></h3>
+            <hr>
+    <p class="ex1">
+    <a id="ref-amati" href="https://journals.sagepub.com/doi/10.1177/12063312231159229" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
+            Taking Play Seriously in Urban Design: The Evolution of Barcelona’s Superblocks
+        Amati, M., Stevens, Q., & Rueda, S. (2024). Taking Play Seriously in Urban Design: The Evolution of Barcelona’s Superblocks. Space and Culture, 27(2), 156-171.
+            </a>
+                 <p class=div space-y-2">
+                  <a id="ref-perez" href="https://link.springer.com/article/10.1186/s12889-025-21835-z" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
+            Environmental and health effects of the Barcelona superblocks
+        </a>
+          <p class=div space-y-2">
+          
+              <a id="ref-tuneourblock" href="https://www.tuneourblock.eu/wp-content/uploads/2024/09/TuneOurBlock_WP02_case-study_Superblocks-in-Barcelona.pdf" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
+             Superblocks in Barcelona
+         </a>
+          <p class=div space-y-2">
+          
+              <a id="ref-nycdcp" href="https://www.nyc.gov/assets/planning/download/pdf/planning-level/urban-design/principles-of-good-urban-design-nyc-022024.pdf" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
+       Principles of Good Urban Design NYC
+           </a>
+                  <p class=div space-y-2">
+              <a id="ref-castrezzati" href="https://citychangers.org/barcelona-superblocks/" target="_blank" rel="noreferrer" class="underline hover:opacity-70">
+Barcelona’s Superblocks: Putting People at the Centre – Literally   By Michele Castrezzati, March 28, 2023
+
+           </a>
+              
+           </p>
+
+    
+    <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+    <!-- Last commit time display -->
+<div id="last-updated">Loading last update time...</div>
+<!-- Verify Button -->
+<button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+</button>
+<script>
+
+    const toggleBtn = document.getElementById('theme-toggle');
+        
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            toggleBtn.innerHTML = '☀️';
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            toggleBtn.innerHTML = isDark ? '☀️' : '🌙';
+        });
+    async function getLastUpdatedTime() {
+        const username = 'FEPSFY6986502';
+        const repo = 'FY6986502';
+       
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/vnd.github.v3+json',
                 }
-            }
-
-            async function verifyLastUpdatedTime() {
-                document.getElementById('last-updated').textContent = 'Verifying...';
-                await getLastUpdatedTime();
-                alert('Last modified time has been successfully verified from GitHub API.');
-            }
-
-            function displayTotalWordCount() {
-                const countedParagraphs = document.querySelectorAll('.word-count-text');
-                let total = 0;
-
-                countedParagraphs.forEach(paragraph => {
-                    const words = paragraph.textContent
-                        .replace(/—/g, ' ')
-                        .trim()
-                        .split(/\s+/)
-                        .filter(Boolean);
-                    total += words.length;
-                });
-
-                document.getElementById('totalWordCount').textContent = `Total word count: ${total}`;
-            }
-
-            window.addEventListener('load', () => {
-                getLastUpdatedTime();
-                displayTotalWordCount();
             });
-        </script>
-    </body>
+            if (!response.ok) {
+                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+            }
+            const commits = await response.json();
+            if (commits && commits.length > 0) {
+                const lastCommitDate = new Date(commits[0].commit.committer.date);
+               
+                // Displaying the time on load
+                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+            } else {
+                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+            }
+        } catch (error) {
+            console.error('Error fetching the last updated time:', error);
+            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
+    }
+    // Function to verify the last update time by re-fetching it from the API
+    async function verifyLastUpdatedTime() {
+        document.getElementById('last-updated').innerText = 'Verifying...';
+        await getLastUpdatedTime();
+        alert("Last modified time has been successfully verified from GitHub API.");
+    }
+    // Initial load to display the time on page load
+   window.addEventListener('load', getLastUpdatedTime);
+</script>
+
+
+ <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount">Testing: count should appear here</p>
+
+<script>
+  function displayTotalWordCount() {
+    const paragraphs = document.querySelectorAll('.word-count-text');
+    let count = 0;
+
+    paragraphs.forEach(paragraph => {
+      count += paragraph.textContent.trim().split(/\s+/).filter(Boolean).length;
+    });
+
+    document.getElementById('totalWordCount').text =
+      `Total word count: ${count}`;
+  }
+
+  document.addEventListener('DOMContentLoaded', displayTotalWordCount);
+</script>
+</body>
 </html>
